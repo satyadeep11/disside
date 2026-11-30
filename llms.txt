@@ -55,6 +55,17 @@
 - [Contact](https://disside.com/contact/)
 - [Sitemap](https://disside.com/sitemap.xml)
 
+## Journal
+- [Journal](https://disside.com/journal/): articles, perspectives and case studies
+- [What building Supervek taught us about branding](https://disside.com/journal/supervek-brand-building-lessons/) by Satyajeet Singh (2026-11-30): First-hand lessons from Supervek's product development, identity, marketplace communication and the operational realities of building an Indian D2C brand.
+- [A founder’s guide to launching a D2C brand in India](https://disside.com/journal/how-to-launch-d2c-brand-india/) by Shivangi S (2026-11-30): A practical D2C startup guide to product validation, unit economics, brand strategy, Shopify and marketplaces, launch marketing and growth.
+- [What happens when every AI company starts looking the same?](https://disside.com/journal/ai-branding-visual-sameness/) by Satyadeep Singh (2026-11-30): A Disside perspective on why AI startups share familiar visual conventions, and how to build a distinctive brand rooted in product experience.
+
+## Journal authors
+- [Shivangi S](https://disside.com/journal/authors/shivangi-s/): Senior Consultant (AM) at EY
+- [Satyajeet Singh](https://disside.com/journal/authors/satyajeet-singh/): Founder, Disside
+- [Satyadeep Singh](https://disside.com/journal/authors/satyadeep-singh/): Senior Cloud Engineer (Azure)
+
 ## Featured projects
 - [Jägermeister x Supervek](https://disside.com/work/jagermeister/): Taking an international brand into India’s underground street culture.
 - [FHD India](https://disside.com/work/fhd/): Making an established architecture practice easier to navigate and understand.

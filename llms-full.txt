@@ -511,6 +511,44 @@ A: Usually a logo, colours, fonts, stationery, project board and brochure templa
 Q: Is this different from real estate branding?
 A: Yes. Real estate branding sells a project to buyers. Studio branding shows a design firm’s quality to clients and developers. See our real estate page for project branding.
 
+# Journal articles
+## What building Supervek taught us about branding
+URL: https://disside.com/journal/supervek-brand-building-lessons/
+Author: Satyajeet Singh (https://disside.com/journal/authors/satyajeet-singh/)
+Published: 2026-11-30
+Category: Inside Disside
+Designing a brand is one experience. Having to live with every decision is quite another. First-hand lessons from Supervek's product development, identity, marketplace communication and the operational realities of building an Indian D2C brand.
+
+## A founder’s guide to launching a D2C brand in India
+URL: https://disside.com/journal/how-to-launch-d2c-brand-india/
+Author: Shivangi S (https://disside.com/journal/authors/shivangi-s/)
+Published: 2026-11-30
+Category: Playbooks
+A brand launch is the beginning of a business system, not the end of a design project. A practical D2C startup guide to product validation, unit economics, brand strategy, Shopify and marketplaces, launch marketing and growth.
+
+## What happens when every AI company starts looking the same?
+URL: https://disside.com/journal/ai-branding-visual-sameness/
+Author: Satyadeep Singh (https://disside.com/journal/authors/satyadeep-singh/)
+Published: 2026-11-30
+Category: Perspectives
+The challenge for an AI brand is not proving that it belongs to the category. It is giving people a reason to remember it. A Disside perspective on why AI startups share familiar visual conventions, and how to build a distinctive brand rooted in product experience.
+
+# Journal authors
+## Shivangi S
+URL: https://disside.com/journal/authors/shivangi-s/
+Senior Consultant (AM) at EY. Shivangi S is a brand strategist who writes about positioning and how consumers and businesses make choices. She is a Senior Consultant (AM) at EY.
+LinkedIn: https://www.linkedin.com/in/shivangi-singh-4bb6181a0/
+
+## Satyajeet Singh
+URL: https://disside.com/journal/authors/satyajeet-singh/
+Founder, Disside. Satyajeet Singh founded Disside in 2012 and works on brand strategy, identity and D2C. He is also the co-founder of Supervek, a culture-led alternative gear brand he has been building since 2015. His background brings together mechanical engineering, industrial design and design thinking. He is based in Hyderabad.
+LinkedIn: https://www.linkedin.com/in/singhsatyajeet/
+
+## Satyadeep Singh
+URL: https://disside.com/journal/authors/satyadeep-singh/
+Senior Cloud Engineer (Azure). Satyadeep Singh is an IT engineer and an SEO and content expert. He is a Senior Cloud Engineer (Azure) with 15+ years of building and operating production systems. He is based in Toronto and writes about technology, AI, SaaS and search.
+LinkedIn: https://www.linkedin.com/in/satyadeep-singh/
+
 # Projects
 ## Jägermeister x Supervek
 URL: https://disside.com/work/jagermeister/
