@@ -57,6 +57,9 @@
 
 ## Journal
 - [Journal](https://disside.com/journal/): articles, perspectives and case studies
+- [Packaging for the quick-commerce era](https://disside.com/journal/packaging-design-quick-commerce-india/) by Satyajeet Singh (2026-12-07): Learn how packaging for Blinkit, Instamart and other quick-commerce channels can work at thumbnail size while preserving physical pack clarity.
+- [The problem with making every brand look premium](https://disside.com/journal/premium-branding-beyond-aesthetics/) by Shivangi S (2026-12-07): Disside examines why looking premium is not always the right strategy and how to design for genuine perceived customer value.
+- [From GPT Engineer to Lovable: More Than a Name Change.](https://disside.com/journal/gpt-engineer-to-lovable-rebranding/) by Shivangi S (2026-12-07): Why did GPT Engineer become Lovable? Disside explores how strategy, naming, identity and product experience came together in this AI brand transformation.
 - [What building Supervek taught us about branding](https://disside.com/journal/supervek-brand-building-lessons/) by Satyajeet Singh (2026-11-30): First-hand lessons from Supervek's product development, identity, marketplace communication and the operational realities of building an Indian D2C brand.
 - [A founder’s guide to launching a D2C brand in India](https://disside.com/journal/how-to-launch-d2c-brand-india/) by Shivangi S (2026-11-30): A practical D2C startup guide to product validation, unit economics, brand strategy, Shopify and marketplaces, launch marketing and growth.
 - [What happens when every AI company starts looking the same?](https://disside.com/journal/ai-branding-visual-sameness/) by Satyadeep Singh (2026-11-30): A Disside perspective on why AI startups share familiar visual conventions, and how to build a distinctive brand rooted in product experience.
