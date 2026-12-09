@@ -1249,6 +1249,18 @@
 /works /work/ 301
 /packaging-design-agency-hyderabad.html /services/packaging-design/ 301
 /brand-strategy-agency-hyderabad.html /services/brand-strategy/ 301
+/blog/ /journal/ 301
+/blog /journal/ 301
+/portfolios/ /work/ 301
+/portfolios /work/ 301
+/project/ /work/ 301
+/project /work/ 301
+/category/ /journal/ 301
+/category /journal/ 301
+/tag/ /journal/ 301
+/tag /journal/ 301
+/author/ /journal/ 301
+/author /journal/ 301
 # Trailing-slash aliases (301)
 /about /about/ 301
 /about.html /about/ 301
