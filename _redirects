@@ -141,8 +141,6 @@
 /feed / 301
 /contact-v2/ /contact/ 301
 /contact-v2 /contact/ 301
-/careers/ /contact/#careers 301
-/careers /contact/#careers 301
 /pages/services.html /services/ 301
 /pages/services /services/ 301
 /pages/services/ /services/ 301
@@ -215,8 +213,8 @@
 /about/placeholder-big-light /about/ 301
 /about/placeholder-light/ /about/ 301
 /about/placeholder-light /about/ 301
-/apply-now/ /contact/#careers 301
-/apply-now /contact/#careers 301
+/apply-now/ /careers/ 301
+/apply-now /careers/ 301
 /bambino/ /work/bambino/ 301
 /bambino /work/bambino/ 301
 /blog-2/ /journal/ 301
@@ -1279,6 +1277,9 @@
 /branding-agency-toronto /branding-agency-toronto/ 301
 /branding-agency-toronto.html /branding-agency-toronto/ 301
 /branding-agency-toronto/index.html /branding-agency-toronto/ 301
+/careers /careers/ 301
+/careers.html /careers/ 301
+/careers/index.html /careers/ 301
 /contact /contact/ 301
 /contact.html /contact/ 301
 /contact/index.html /contact/ 301
