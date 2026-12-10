@@ -18,3 +18,7 @@
 
 /video/*
   Cache-Control: public, max-age=2592000
+
+/branding-agency-toronto.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://disside.com/branding-agency-toronto/>; rel="canonical"

@@ -49,6 +49,7 @@
 - [All services](https://disside.com/services/)
 - [Branding agency in Hyderabad](https://disside.com/branding-agency-hyderabad/)
 - [Branding agency for Toronto and international brands](https://disside.com/branding-agency-toronto/): Toronto representative in North York, Ontario; international client work and CAD price guide
+- [Toronto page as markdown](https://disside.com/branding-agency-toronto.md): plain-text copy of the Toronto page with hours in Toronto time, CAD guide prices, Canadian rules and FAQs
 - [Inspire: interactive web ideas](https://disside.com/inspire/)
 - [Brand project scope & timeline calculator](https://disside.com/brand-project-calculator/): pick industry, services and stage to see a typical timeline in weeks (no prices)
 - [All work](https://disside.com/work/) (73 projects)
@@ -58,6 +59,7 @@
 
 ## Journal
 - [Journal](https://disside.com/journal/): articles, perspectives and case studies
+- [What does branding cost in Toronto in 2026?](https://disside.com/journal/branding-cost-toronto/) by Satyajeet Singh (2026-12-10): Published 2026 branding prices in Toronto, in CAD before HST, for logos, identity systems, packaging and websites, and how to brief for comparable quotes.
 - [Packaging for the quick-commerce era](https://disside.com/journal/packaging-design-quick-commerce-india/) by Satyajeet Singh (2026-12-07): Learn how packaging for Blinkit, Instamart and other quick-commerce channels can work at thumbnail size while preserving physical pack clarity.
 - [The problem with making every brand look premium](https://disside.com/journal/premium-branding-beyond-aesthetics/) by Shivangi S (2026-12-07): Disside examines why looking premium is not always the right strategy and how to design for genuine perceived customer value.
 - [From GPT Engineer to Lovable: More Than a Name Change.](https://disside.com/journal/gpt-engineer-to-lovable-rebranding/) by Shivangi S (2026-12-07): Why did GPT Engineer become Lovable? Disside explores how strategy, naming, identity and product experience came together in this AI brand transformation.
