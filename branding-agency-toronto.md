@@ -1,7 +1,7 @@
 # Branding Agency for Toronto & International Brands
 
 Canonical page: https://disside.com/branding-agency-toronto/
-Updated: 2026-12-10 · Author: Satyajeet Singh, founder of Disside
+Updated: 2026-12-09 · Author: Satyajeet Singh, founder of Disside
 
 ## Quick answer
 Disside is an independent branding agency in Hyderabad, India, working since 2012, and it serves Toronto businesses through a representative in North York, Ontario; there is no Toronto office. We do not sell a standalone logo: our branding package includes logo design and identity, from CAD $3,500 for a basic project, quoted as a fixed fee in Canadian dollars. A new identity usually takes 4 to 6 weeks. Prices exclude HST/applicable taxes. Contact us on WhatsApp, through the enquiry form or by email for the fastest response. Live calls with our representative are available in your Toronto morning, and feedback you send by the end of your day is usually answered by your next morning.
