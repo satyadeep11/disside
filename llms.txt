@@ -48,15 +48,14 @@
 - [Home](https://disside.com/)
 - [All services](https://disside.com/services/)
 - [Branding agency in Hyderabad](https://disside.com/branding-agency-hyderabad/)
-- [Branding agency for Toronto and international brands](https://disside.com/branding-agency-toronto/): Toronto representative in North York, Ontario; international client work and CAD price guide
-- [Toronto page as markdown](https://disside.com/branding-agency-toronto.md): plain-text copy of the Toronto page with hours in Toronto time, CAD guide prices, Canadian rules and FAQs
+- [Branding agency for Toronto businesses](https://disside.com/branding-agency-toronto/): Designed in our Hyderabad studio, with a representative in North York. CAD prices, international work and enquiries.
+- [Toronto page as markdown](https://disside.com/branding-agency-toronto.md): plain-text copy of the Toronto page with CAD pricing, case studies, Toronto hours, FAQs and local contact options
 - [Inspire: interactive web ideas](https://disside.com/inspire/)
 - [Brand project scope & timeline calculator](https://disside.com/brand-project-calculator/): pick industry, services and stage to see a typical timeline in weeks (no prices)
 - [All work](https://disside.com/work/) (73 projects)
 - [About Disside](https://disside.com/about/)
 - [Contact](https://disside.com/contact/)
 - [Give Back: free branding and websites for charities and schools](https://disside.com/give-back/): free brand identity, website and ongoing upkeep for registered charities, NGOs, schools and colleges; application form
-- [Careers](https://disside.com/careers/): open roles (Graphic Design Intern, Brand / Visual Designer, Social Media Intern, Motion Design Intern) and the application form
 - [Sitemap](https://disside.com/sitemap.xml)
 
 ## Journal
