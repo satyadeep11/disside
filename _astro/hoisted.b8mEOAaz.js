@@ -1,0 +1,1 @@
+import"./NewsletterForm.astro_astro_type_script_index_0_lang.BvBZegNR.js";import"./hoisted.DVu4ZnoQ.js";import"./hoisted.9XnJorif.js";document.querySelector(".ja-catb")?.addEventListener("click",t=>{const e=window.jcapFilter;typeof e=="function"&&(t.preventDefault(),e(t.currentTarget.dataset.cat))});
