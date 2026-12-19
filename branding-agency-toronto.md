@@ -196,7 +196,7 @@ For the fastest response, use WhatsApp, the [enquiry form](https://disside.com/b
 
 Representative in North York · [+1 905-783-5996](tel:+19057835996) · [toronto@disside.com](mailto:toronto@disside.com)
 
-[Book a 30-minute conversation](https://calendly.com/superjeet/30min)
+[Book a 30-minute conversation](https://calendly.com/disside)
 
 ### [Toronto enquiry form](https://disside.com/branding-agency-toronto/#toronto-form)
 

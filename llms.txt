@@ -49,6 +49,8 @@
 - [All services](https://disside.com/services/)
 - [Branding agency in Hyderabad](https://disside.com/branding-agency-hyderabad/)
 - [Branding agency for Toronto businesses](https://disside.com/branding-agency-toronto/): Designed in our Hyderabad studio, with a representative in North York. CAD prices, international work and enquiries.
+- [Branding agency for London businesses](https://disside.com/branding-agency-london/): Disside has a representative in London; London enquiries: london@disside.com
+- [Disside Brand Sprint](https://disside.com/brand-sprint/): 2-week visual brand sprint for a flat ₹10L, or 3 weeks with Brand Strategy for ₹12L
 - [Toronto page as markdown](https://disside.com/branding-agency-toronto.md): plain-text copy of the Toronto page with CAD pricing, case studies, Toronto hours, FAQs and local contact options
 - [Inspire: interactive web ideas](https://disside.com/inspire/)
 - [Brand project scope & timeline calculator](https://disside.com/brand-project-calculator/): pick industry, services and stage to see a typical timeline in weeks (no prices)
@@ -61,6 +63,9 @@
 
 ## Journal
 - [Journal](https://disside.com/journal/): articles, perspectives and case studies
+- [Karma Kettle: Translating a tea experience into a visual identity](https://disside.com/journal/karma-kettle-tea-branding-packaging/) by Satyajeet Singh (2026-12-14): Inside Disside's Karma Kettle project, from naming and positioning to illustrated tea tins and a coherent digital brand experience.
+- [How heritage food brands can attract a new generation](https://disside.com/journal/heritage-food-branding-new-generation/) by Shivangi S (2026-12-14): A strategy for modernising heritage food brands through customer insight, recognisable packaging, new formats and clearer digital discovery.
+- [Why The Whole Truth made transparency its identity](https://disside.com/journal/whole-truth-foods-transparency-branding/) by Shivangi S (2026-12-14): How The Whole Truth and Thought Over Design turn ingredient disclosure and a distinctive annotation system into a food brand identity.
 - [What does branding cost in Toronto in 2026?](https://disside.com/journal/branding-cost-toronto/) by Satyajeet Singh (2026-12-10): Published 2026 branding prices in Toronto, in CAD before HST, for logos, identity systems, packaging and websites, and how to brief for comparable quotes.
 - [Packaging for the quick-commerce era](https://disside.com/journal/packaging-design-quick-commerce-india/) by Satyajeet Singh (2026-12-07): Learn how packaging for Blinkit, Instamart and other quick-commerce channels can work at thumbnail size while preserving physical pack clarity.
 - [The problem with making every brand look premium](https://disside.com/journal/premium-branding-beyond-aesthetics/) by Shivangi S (2026-12-07): Disside examines why looking premium is not always the right strategy and how to design for genuine perceived customer value.
